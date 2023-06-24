@@ -44,6 +44,6 @@ Description: No console available.\
 Fixes: Do not start ChattClient without a console (headless), do not start ChattClient using an IDE console.
 ## Error D1
 Thrown from: Database.java:53-58 (you won't find Database.java here)\
-Frequency: 1\
+Frequency: 1, 4\
 Description: Attempted to end connection of the database.\
-Fixes: Update your ChattClient, otherwise make an issue if it didn't work.\
+Fixes: Mod ChattClient yourself and use your own database/Update your ChattClient, otherwise make an issue if it didn't work.\
